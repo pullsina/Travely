@@ -12,6 +12,72 @@ Travely is a school project created by 3 students, Anastasiya, Filippa and Linda
 
 Travely is an educational geography game designed to help users learn and practice countries, flags and capitals in a fun and interactive way. The app combines learning with gamification, allowing users to test their knowledge and earn rewards based on their performance.
 
+## Portfolio overview
+
+Travely was developed as a collaborative full-stack project during our studies at Newton. The application was designed, implemented and tested as a complete product, with a React frontend, an ASP.NET Core backend and a SQL Server database.
+
+The project is also available as a [deployed web application](https://travely-frontend-2026-gta2arhfdxc9b0ck.germanywestcentral-01.azurewebsites.net/). The first request can take a little longer when the Azure services have been inactive, because the development deployment uses automatic pausing to reduce costs.
+
+## Screenshots
+
+### Learning mode
+
+Learning mode presents countries with their flags, capitals, images and short facts. Users can browse countries within a continent and open additional information as they learn.
+
+![Learning mode country list](docs/screenshots/learning-country-list.png)
+
+![Learning mode country card](docs/screenshots/learning-country-card.png)
+
+### Practice mode
+
+Practice mode lets users answer questions without affecting their challenge score. It supports both capital and flag questions, hints and expandable country information.
+
+![Practice mode capital question](docs/screenshots/practice-capital-question.png)
+
+![Practice mode flag question](docs/screenshots/practice-flag-question.png)
+
+![Practice mode country details](docs/screenshots/practice-flag-details.png)
+
+### Challenge mode
+
+Challenge mode adds a time limit, points and feedback after submitting an answer. Questions can use different formats, including maps, flags and capitals.
+
+![Challenge mode flag question](docs/screenshots/challenge-flag-question.png)
+
+![Challenge mode map question](docs/screenshots/challenge-map-question.png)
+
+![Challenge mode result](docs/screenshots/challenge-result.png)
+
+### Progress and results
+
+Users can review their performance and see progress per continent.
+
+![Results overview](docs/screenshots/results.png)
+
+## My contributions
+
+My main contributions to Travely were full-stack development, with a particular focus on the quiz flow, backend integration and responsive user experience.
+
+- Built and connected frontend quiz flows for Learning, Practice and Challenge modes.
+- Implemented and refined question handling, answer selection, hints, timers and result feedback.
+- Developed responsive layouts for mobile, tablet, foldable devices and desktop screens.
+- Improved navigation between continents and modes, including responsive dropdowns and country lists.
+- Worked on the Challenge Mode flow, including score handling, progress and saved results.
+- Connected React components to the ASP.NET Core API and handled loading and error states.
+- Worked with authentication, user progress and result data stored through Entity Framework Core and SQL Server.
+- Tested the application across multiple viewport sizes and improved spacing, typography, controls and interaction behaviour.
+- Contributed to Azure deployment and debugging of frontend/API configuration.
+
+## Team
+
+Travely was created by three students at [Newton](https://www.newton.se/):
+
+- Anastasiya Litvinkova - full-stack development, quiz flow, responsive UX and integration
+- [Filippa Bengtsson](https://github.com/Filippa24) - frontend development, visual design and user interface work
+- [Linda-Maria Modig](https://github.com/Nomadity1) - backend, authentication, user results and application features
+
+The project repository is available at [github.com/pullsina/Travely](https://github.com/pullsina/Travely).
+
 ## Game Modes
 
 Travely consists of three different game modes, designed to help the user gradually build and test their geographical knowledge.
